@@ -7,6 +7,7 @@ No "100x secret strategy". Real data, fees included, out-of-sample tests, and th
 **Projects**
 
 - 📈 [mara-ai-backtester](https://github.com/maraai-dev/mara-ai-backtester): honest crypto strategy backtests on Binance data
+- 🌐 [Live dashboard](https://maraai-dev.github.io/mara-ai-backtester/): paper bot trading every day + all results
 
 **Follow the experiments:** X: @your_handle
 
