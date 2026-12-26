@@ -13,6 +13,6 @@ I build trading bots and test market folklore in public, with AI. Real data, fee
 </tr>
 </table>
 
-**[Open the live dashboard](https://maraai-dev.github.io/mara-ai-backtester/)** for the daily paper bot.
+**[Open the live dashboard](https://maraai-dev.github.io/mara-ai-backtester/)** for the daily paper bot, or follow [@maraaiai on X](https://x.com/maraaiai).
 
 <sub>Not financial advice.</sub>
