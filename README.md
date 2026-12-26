@@ -1,17 +1,18 @@
-### Mara AI
+<p align="center"><img src="assets/banner.svg" alt="Mara AI" width="100%"></p>
 
-Trading bots, backtests and market experiments, built in public with AI.
+I build trading bots and test market folklore in public, with AI. Real data, fees included, and the losing results stay in.
 
-No "100x secret strategy". Real data, fees included, out-of-sample tests, and the losers shown next to the winners.
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/maraai-dev/mara-trade-bot"><img src="https://raw.githubusercontent.com/maraai-dev/mara-trade-bot/main/docs/dashboard.jpg" alt="mara-trade-bot"></a><br><b>🤖 <a href="https://github.com/maraai-dev/mara-trade-bot">mara-trade-bot</a></b><br>Order flow, signals and a paper account over 7 exchanges. Following whales lost money in the first test.</td>
+<td width="50%" valign="top"><a href="https://github.com/maraai-dev/mara-ai-backtester"><img src="https://raw.githubusercontent.com/maraai-dev/mara-ai-backtester/main/paper/equity.png" alt="mara-ai-backtester"></a><br><b>📈 <a href="https://github.com/maraai-dev/mara-ai-backtester">mara-ai-backtester</a></b><br>Strategy backtests, plus a paper bot that trades and commits its results every day.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/maraai-dev/mara-ai-lab"><img src="https://raw.githubusercontent.com/maraai-dev/mara-ai-lab/main/experiments/001-fear-and-greed/chart.png" alt="mara-ai-lab"></a><br><b>🧪 <a href="https://github.com/maraai-dev/mara-ai-lab">mara-ai-lab</a></b><br>One question per folder. Buying fear on BTC returned -44%, holding returned +409%.</td>
+<td width="50%" valign="top"><a href="https://github.com/maraai-dev/mara-spread-scanner"><img src="assets/spreads.svg" alt="mara-spread-scanner"></a><br><b>🔍 <a href="https://github.com/maraai-dev/mara-spread-scanner">mara-spread-scanner</a></b><br>Finds price gaps between 6 exchanges and says why they are traps. First scan: 53 gaps, none clean.</td>
+</tr>
+</table>
 
-**Projects**
-
-- 📈 [mara-ai-backtester](https://github.com/maraai-dev/mara-ai-backtester): honest crypto strategy backtests on Binance data
-- 🧪 [mara-ai-lab](https://github.com/maraai-dev/mara-ai-lab): small honest experiments on crypto folklore (Fear & Greed, buying the dip, ...)
-- 🔍 [mara-spread-scanner](https://github.com/maraai-dev/mara-spread-scanner): cross-exchange spread scanner that explains why "free money" spreads are traps
-- 🤖 [mara-trade-bot](https://github.com/maraai-dev/mara-trade-bot): multi-exchange trading bot (Hyperliquid, Binance, OKX, Bitget, Gate, KuCoin, BingX), work in progress
-- 🌐 [Live dashboard](https://maraai-dev.github.io/mara-ai-backtester/): paper bot trading every day + all results
-
-**Follow the experiments:** X: @your_handle
+**[Open the live dashboard](https://maraai-dev.github.io/mara-ai-backtester/)** for the daily paper bot.
 
 <sub>Not financial advice.</sub>
